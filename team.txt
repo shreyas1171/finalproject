@@ -1,0 +1,5 @@
+Warrior|Ares
+Mage|Merlin
+Archer|Robin
+Priest|Cleric
+Rogue|Shade
